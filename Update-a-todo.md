@@ -10,10 +10,10 @@
 
 | Field              | Method | Type   | Description             | Required                               |
 |--------------------|--------|--------|-------------------------|--------------------------------------- |
-| name               | POST   | string | tên task todo           |                                        |
-| description        | POST   | string | mô tả                   |                                        |
-| status             | POST   | string | id của user được assign | nếu có thì phải là ("NEW", "COMPLETE") |
-| date_of_completion | POST   | string | hạn hoàn thành todo     | theo format yyyy-mm-ddThh:mm           |
+| name               | PUT    | string | tên task todo           |                                        |
+| description        | PUT    | string | mô tả                   |                                        |
+| status             | PUT    | string | id của user được assign | nếu có thì phải là ("NEW", "COMPLETE") |
+| date_of_completion | PUT    | string | hạn hoàn thành todo     | theo format yyyy-mm-ddThh:mm           |
 
 ### Success 200:
 
