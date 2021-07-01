@@ -1,7 +1,5 @@
 Todo API - Version 1
 
-Diagrams
-
 ### API diagrams
 
 ```text
@@ -16,3 +14,14 @@ Diagrams
 /api/v1/todo/<pk:int>			# DELETE: [API 5] Delete a todo
 /api/v1/user				# GET:    [API 8] Get all user
 ```
+
+### API References
++ [API 1](https://github.com/Merevoli-DatLuu/entrace_test_to_do_api/wiki/Signup-API)
++ [API 2](https://github.com/Merevoli-DatLuu/entrace_test_to_do_api/wiki/Signin-API)
++ [API 3](https://github.com/Merevoli-DatLuu/entrace_test_to_do_api/wiki/Add-a-new-todo-API)
++ [API 4](https://github.com/Merevoli-DatLuu/entrace_test_to_do_api/wiki/Update-a-todo)
++ [API 5](https://github.com/Merevoli-DatLuu/entrace_test_to_do_api/wiki/Delete-a-todo)
++ [API 6](https://github.com/Merevoli-DatLuu/entrace_test_to_do_api/wiki/Get-all-todos-API)
++ [API 7](https://github.com/Merevoli-DatLuu/entrace_test_to_do_api/wiki/Get-a-todo-API)
++ [API 8](https://github.com/Merevoli-DatLuu/entrace_test_to_do_api/wiki/List-user-API)
++ [API 9](https://github.com/Merevoli-DatLuu/entrace_test_to_do_api/wiki/Assign-a-todo-API)
