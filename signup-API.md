@@ -7,11 +7,11 @@
 
 ### Parameter:
 
-| Field     | Method | Type   | Description       | Required |
-|-----------|--------|--------|-------------------|----------|
-| username  | GET    | string | Tên tài khoản     | *        |
-| password  | GET    | string | Mật khẩu          | *        |
-| password2 | GET    | string | Mât khẩu xác nhận | *        |
+| Field     | Method | Type   | Description       | Required                |
+|-----------|--------|--------|-------------------|------------------------ |
+| username  | GET    | string | Tên tài khoản     | *                       |
+| password  | GET    | string | Mật khẩu          | *                       |
+| password2 | GET    | string | Mât khẩu xác nhận | * và trùng với password |
 
 ### Success 200:
 
