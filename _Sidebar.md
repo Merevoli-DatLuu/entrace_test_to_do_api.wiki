@@ -8,6 +8,6 @@
         * [get-detail](https://github.com/Merevoli-DatLuu/entrace_test_to_do_api/wiki/Get-a-todo-API)
         * [update](https://github.com/Merevoli-DatLuu/entrace_test_to_do_api/wiki/Update-a-todo)
         * [delete](https://github.com/Merevoli-DatLuu/entrace_test_to_do_api/wiki/Delete-a-todo)
-        * [assign](https://github.com/Merevoli-DatLuu/entrace_test_to_do_api/wiki/Assign-a-todo-API)> 
+        * [assign](https://github.com/Merevoli-DatLuu/entrace_test_to_do_api/wiki/Assign-a-todo-API)
     * user
         * [get-all](https://github.com/Merevoli-DatLuu/entrace_test_to_do_api/wiki/List-user-API)
