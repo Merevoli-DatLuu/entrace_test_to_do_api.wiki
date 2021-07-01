@@ -1,4 +1,4 @@
-# /todo/<pk:int> `PUT` - Thay đổi thông tin một todo
+# /todo/<<pk:int>> `PUT` - Thay đổi thông tin một todo
 
 ## **HTTP/1.1 PUT** ```/api/v1/todo/<pk:int>```
 
