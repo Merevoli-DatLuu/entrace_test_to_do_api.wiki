@@ -2,7 +2,7 @@ Todo API - Version 1
 
 Diagrams
 
-### b| API diagrams
+### API diagrams
 
 ```text
 /admin					# Admin site
