@@ -1,4 +1,4 @@
-# /todo/<pk:int> `POST` - Thêm một record todo mới
+# /todo/<<pk:int>> `POST` - Thêm một record todo mới
 
 ## **HTTP/1.1 GET** ```/api/v1/todo/<pk:int>```
 
