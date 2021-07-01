@@ -1,6 +1,6 @@
 # /auth/signup - Đăng kí tài khoản người dùng mới
 
-## **HTTP/1.1 GET** ```/api/v1/auth/signup```
+## **HTTP/1.1 POST** ```/api/v1/auth/signup```
 
 * *Permission*: ```everyone```
 * *Require Logged In*: ```false```
@@ -9,9 +9,9 @@
 
 | Field     | Method | Type   | Description       | Required                |
 |-----------|--------|--------|-------------------|------------------------ |
-| username  | GET    | string | Tên tài khoản     | *                       |
-| password  | GET    | string | Mật khẩu          | *                       |
-| password2 | GET    | string | Mât khẩu xác nhận | * và trùng với password |
+| username  | POST   | string | Tên tài khoản     | *                       |
+| password  | POST   | string | Mật khẩu          | *                       |
+| password2 | POST   | string | Mât khẩu xác nhận | * và trùng với password |
 
 ### Success 200:
 
