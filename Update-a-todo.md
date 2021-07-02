@@ -12,7 +12,7 @@
 |--------------------|--------|--------|-------------------------|--------------------------------------- |
 | name               | PUT    | string | tên task todo           |                                        |
 | description        | PUT    | string | mô tả                   |                                        |
-| status             | PUT    | string | id của user được assign | nếu có thì phải là ("NEW", "COMPLETE") |
+| status             | PUT    | string | trạng thái của todo     | nếu có thì phải là ("NEW", "COMPLETE") |
 | date_of_completion | PUT    | string | hạn hoàn thành todo     | theo format yyyy-mm-ddThh:mm           |
 
 ### Success 200:
