@@ -1,4 +1,4 @@
-# /todo `GET` - Đăng nhập tài khoản người dùng
+# /todo `GET` - Lấy danh sách tất cả các todo
 
 ## **HTTP/1.1 GET** ```/api/v1/todo```
 
