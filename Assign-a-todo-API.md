@@ -1,6 +1,6 @@
-# /todo/<<pk:int>> `POST` - Thêm một record todo mới
+# /todo/<<pk:int>> `POST` - Assign todo cho một user chỉ định
 
-## **HTTP/1.1 GET** ```/api/v1/todo/<pk:int>```
+## **HTTP/1.1 POST** ```/api/v1/todo/<pk:int>```
 
 * *Permission*: ```everyone```
 * *Require Logged In*: ```true```
