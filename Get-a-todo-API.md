@@ -1,4 +1,4 @@
-# /todo/<<pk:int>> `GET` - Thêm một record todo mới
+# /todo/<<pk:int>> `GET` - Lấy thông tin một record todo
 
 ## **HTTP/1.1 GET** ```/api/v1/todo/<pk:int>```
 
