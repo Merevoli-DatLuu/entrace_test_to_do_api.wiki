@@ -24,6 +24,18 @@
 
 ### Example:
 
+#### Request body
+
+```json
+{
+    "name": "todo 7",
+    "description": "description of todo 7",
+    "user_id": 2,
+    "date_of_completion: "2021-12-30T12:30"
+}
+```
+
+#### Response
 ```json
 {
     "status": "success",
