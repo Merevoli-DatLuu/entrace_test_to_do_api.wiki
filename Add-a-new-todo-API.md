@@ -7,12 +7,12 @@
 
 ### Parameter:
 
-| Field              | Method | Type   | Description             | Required                          |
-|--------------------|--------|--------|-------------------------|---------------------------------- |
-| name               | POST   | string | tên task todo           | *                                 |
-| description        | POST   | string | mô tả                   | *                                 |
-| user_id            | POST   | int    | id của user được assign | *                                 |
-| date_of_completion | POST   | string | hạn hoàn thành todo     | * và theo format yyyy-mm-ddThh:mm |
+| Field              | Method | Type   | Description             | Required                            |
+|--------------------|--------|--------|-------------------------|------------------------------------ |
+| name               | POST   | string | tên task todo           | *                                   |
+| description        | POST   | string | mô tả                   | *                                   |
+| user_id            | POST   | int    | id của user được assign | *                                   |
+| date_of_completion | POST   | string | hạn hoàn thành todo     | * và theo format `yyyy-mm-ddThh:mm` |
 
 ### Success 200:
 
